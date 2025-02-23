@@ -13,9 +13,15 @@
 4)Created docker account
 
 
-5)Create git init
+5)
+
+STEP 1:Create git init
 
 ![Screenshot 2025-02-23 123734](https://github.com/user-attachments/assets/2e31172f-494a-493f-bbcf-1641e75ca5e8)
+
+STEP 2:Create 
+
+
 
 
 
