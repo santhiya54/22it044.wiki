@@ -10,5 +10,15 @@
 
 ![image](https://github.com/user-attachments/assets/be927953-7ace-43e6-aa6a-c9a3b6752d81)
 
+4)Created docker account
+
+
+5)Create git init
+
+![Screenshot 2025-02-23 123734](https://github.com/user-attachments/assets/2e31172f-494a-493f-bbcf-1641e75ca5e8)
+
+
+
+
 
 
