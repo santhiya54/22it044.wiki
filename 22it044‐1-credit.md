@@ -38,6 +38,23 @@ Step 4:Created git commit
 
 ![image](https://github.com/user-attachments/assets/10e70503-a9d7-4978-9b45-b32c33b49b43)
 
+step 5: git push command
+
+![Screenshot 2025-02-23 142805](https://github.com/user-attachments/assets/9a061c93-62ff-4b4c-8579-6eac08509a20)
+
+![Screenshot 2025-02-23 143804](https://github.com/user-attachments/assets/6223e115-2832-4134-aeda-8ca73a29d9de)
+
+![Screenshot 2025-02-23 143845](https://github.com/user-attachments/assets/35c5005a-4e8b-4a19-85b9-2d3e88fa6f64)
+
+step 6:pushed into git repository
+
+![Screenshot 2025-02-23 143920](https://github.com/user-attachments/assets/17cf6900-2c10-4121-9f7d-2fd044b24c87)
+
+
+
+
+
+
 
 
 
