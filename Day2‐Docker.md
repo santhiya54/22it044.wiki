@@ -56,7 +56,7 @@ localhost:44
 16)docker logout
 ![image](https://github.com/user-attachments/assets/a8be583f-9a5b-4bc4-8655-b9059a854e28)
 
-17)cmd for python install or not
+17)python -V (python install or not)
 ![image](https://github.com/user-attachments/assets/9723e8c9-957c-448a-a792-9c9b0e8732fb)
 
 18)pip install flask
