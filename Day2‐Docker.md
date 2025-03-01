@@ -62,7 +62,7 @@ localhost:44
 18)pip install flask
 ![image](https://github.com/user-attachments/assets/df6ca0f0-c25f-4c26-86a8-bdb55949d681)
 
-19)
+19)python hello-world.py
 ![Screenshot 2025-03-01 144902](https://github.com/user-attachments/assets/c9acc8dd-a11d-4b5a-8bfa-d5c8816fbba2)
 
 OUTPUT:
