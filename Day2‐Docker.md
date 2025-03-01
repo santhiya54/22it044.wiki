@@ -50,6 +50,12 @@
 localhost:44
 ![image](https://github.com/user-attachments/assets/440693a4-ff7a-425e-b738-0e091d9f5b78)
 
+15)docker login
+![image](https://github.com/user-attachments/assets/00b35cf1-72e6-43d6-bf78-955c503c4289)
+
+16)docker logout
+
+
 
 
 
