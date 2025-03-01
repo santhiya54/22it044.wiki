@@ -15,6 +15,8 @@
 ![image](https://github.com/user-attachments/assets/c5212463-7a60-4d2e-a881-79233c865a59)
 
 5)Delete Docker nginx
+![image](https://github.com/user-attachments/assets/b53d7d75-b57b-44d4-b601-ff00de972e62)
+
 
 
 
