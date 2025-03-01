@@ -26,7 +26,7 @@
 8)Docker ps -a(Container view)
 ![image](https://github.com/user-attachments/assets/8abd9521-4a32-41da-b7c2-7869eeb591b6)
 
-9)Docker rm<cont_id> deleting container 
+9)Docker rm<cont_id> (deleting container) 
 ![image](https://github.com/user-attachments/assets/22bac826-d277-4b3d-9f44-0d3559a4e1d2)
 
 
