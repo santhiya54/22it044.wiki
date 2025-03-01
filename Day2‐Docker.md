@@ -17,6 +17,10 @@
 5)Delete Docker nginx
 ![image](https://github.com/user-attachments/assets/b53d7d75-b57b-44d4-b601-ff00de972e62)
 
+6)Run Docker hello-world
+![Screenshot 2025-03-01 113403](https://github.com/user-attachments/assets/78f24406-c70d-4a8d-9ddf-3819b28e225b)
+
+
 
 
 
