@@ -44,8 +44,12 @@
 13)docker ps
 ![image](https://github.com/user-attachments/assets/aeaddd2b-eb6e-4371-a2a5-c8c854311985)
 
-14)
+14)docker run -d -p 44:80 docker/getting-started(SYNTAX:docker run -d -p host_port:container_port)
 ![image](https://github.com/user-attachments/assets/f0f2bcc8-da4d-425f-8868-720809a49543)
+
+localhost:44
+![image](https://github.com/user-attachments/assets/440693a4-ff7a-425e-b738-0e091d9f5b78)
+
 
 
 
