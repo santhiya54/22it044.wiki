@@ -35,6 +35,10 @@
 11)docker image ls
 ![image](https://github.com/user-attachments/assets/366e813a-a8c0-4a76-b3eb-c14bcec3b7ec)
 
+12)docker run docker/getting-started
+![image](https://github.com/user-attachments/assets/f7f75086-bc89-492c-9a58-b21b36ff7f92)
+
+
 
 
 
