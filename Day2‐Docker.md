@@ -1,18 +1,21 @@
-Docker version
+1)Docker version
 ![Screenshot 2025-03-01 102324](https://github.com/user-attachments/assets/37146b33-804a-40c8-94a6-020afb9a1920)
 
-Docker images
+2)Docker images
 ![image](https://github.com/user-attachments/assets/7e2a9b8e-bf86-4d3a-8509-eda96d5165fb)
 
-Docker pull nginx
+3)Docker pull nginx
 ![image](https://github.com/user-attachments/assets/bcad2550-0227-4ef2-8ab5-4b97c7af974c)
 
 ![Screenshot 2025-03-01 111432](https://github.com/user-attachments/assets/34d5dcc4-e23f-44ee-8291-4ac84530436e)
 
-Docker pull hello-world
+4)Docker pull hello-world
 ![Screenshot 2025-03-01 111844](https://github.com/user-attachments/assets/1c9013fc-ce4e-439f-bc19-161ed006aefb)
 
 ![image](https://github.com/user-attachments/assets/c5212463-7a60-4d2e-a881-79233c865a59)
+
+5)Delete Docker nginx
+
 
 
 
