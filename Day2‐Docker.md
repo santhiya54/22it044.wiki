@@ -38,6 +38,11 @@
 12)docker run docker/getting-started
 ![image](https://github.com/user-attachments/assets/f7f75086-bc89-492c-9a58-b21b36ff7f92)
 
+![Screenshot 2025-03-01 121333](https://github.com/user-attachments/assets/204d548b-9727-45c8-88de-61ba4eb12f64)
+
+13)docker run -d docker/getting-started
+
+
 
 
 
