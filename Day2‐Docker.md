@@ -59,6 +59,10 @@ localhost:44
 17)cmd for python install or not
 ![image](https://github.com/user-attachments/assets/9723e8c9-957c-448a-a792-9c9b0e8732fb)
 
+18)pip install flask
+![image](https://github.com/user-attachments/assets/df6ca0f0-c25f-4c26-86a8-bdb55949d681)
+
+
 
 
 
