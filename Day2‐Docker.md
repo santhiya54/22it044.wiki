@@ -9,5 +9,9 @@ Docker pull
 
 ![Screenshot 2025-03-01 111432](https://github.com/user-attachments/assets/34d5dcc4-e23f-44ee-8291-4ac84530436e)
 
+Docker pull hello-world
+![Screenshot 2025-03-01 111844](https://github.com/user-attachments/assets/1c9013fc-ce4e-439f-bc19-161ed006aefb)
+
+
 
 
