@@ -20,11 +20,15 @@
 6)Run Docker hello-world
 ![Screenshot 2025-03-01 113403](https://github.com/user-attachments/assets/78f24406-c70d-4a8d-9ddf-3819b28e225b)
 
-7)Docker container created and deleted
+7)Docker container ls
 ![image](https://github.com/user-attachments/assets/78dc51e1-4a40-4653-88aa-d0d30493e948)
 
-8)Docker Container view
+8)Docker ps and ps -a(Container view)
 ![image](https://github.com/user-attachments/assets/8abd9521-4a32-41da-b7c2-7869eeb591b6)
+
+9)Docker rm<cont_id> deleting container 
+![image](https://github.com/user-attachments/assets/22bac826-d277-4b3d-9f44-0d3559a4e1d2)
+
 
 
 
