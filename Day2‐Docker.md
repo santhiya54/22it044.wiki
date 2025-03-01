@@ -44,6 +44,10 @@
 13)docker ps
 ![image](https://github.com/user-attachments/assets/aeaddd2b-eb6e-4371-a2a5-c8c854311985)
 
+14)
+![image](https://github.com/user-attachments/assets/f0f2bcc8-da4d-425f-8868-720809a49543)
+
+
 
 
 
