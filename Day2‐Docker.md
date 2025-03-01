@@ -29,6 +29,10 @@
 9)Docker rm<cont_id> (deleting container) 
 ![image](https://github.com/user-attachments/assets/22bac826-d277-4b3d-9f44-0d3559a4e1d2)
 
+10)Docker pull docker/getting-started
+![Screenshot 2025-03-01 120330](https://github.com/user-attachments/assets/285a95e0-a224-49bf-9502-620e2a77ac98)
+
+
 
 
 
