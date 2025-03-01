@@ -4,3 +4,7 @@ Docker version
 Docker images
 ![image](https://github.com/user-attachments/assets/7e2a9b8e-bf86-4d3a-8509-eda96d5165fb)
 
+Docker pull
+![image](https://github.com/user-attachments/assets/bcad2550-0227-4ef2-8ab5-4b97c7af974c)
+
+
