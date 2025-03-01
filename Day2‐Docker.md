@@ -20,6 +20,9 @@
 6)Run Docker hello-world
 ![Screenshot 2025-03-01 113403](https://github.com/user-attachments/assets/78f24406-c70d-4a8d-9ddf-3819b28e225b)
 
+7)
+![image](https://github.com/user-attachments/assets/78dc51e1-4a40-4653-88aa-d0d30493e948)
+
 
 
 
