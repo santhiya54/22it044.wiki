@@ -19,6 +19,11 @@
 6)docker compose up -d
 ![image](https://github.com/user-attachments/assets/5c3ee328-d776-4006-9c90-eaf9e70ff06f)
 
+7)docker compose OUTPUT:
+![Screenshot 2025-03-02 150549](https://github.com/user-attachments/assets/a3dfc79e-1b86-4f3a-9b5c-4f2456004226)
+![image](https://github.com/user-attachments/assets/bb07388c-af72-4e1d-a0df-99785f335914)
+
+
 
 
 
