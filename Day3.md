@@ -11,7 +11,8 @@
 ![image](https://github.com/user-attachments/assets/817b5328-3507-4817-97cb-0291a5b359b6)
 
 4)create compose.yml
-![image](https://github.com/user-attachments/assets/72f03fbb-ae41-44b5-88b8-925a77508142)
+![image](https://github.com/user-attachments/assets/964a6494-7c57-4775-8958-888280bec8fd)
+
 
 
 
