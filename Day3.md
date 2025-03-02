@@ -13,6 +13,10 @@
 4)create compose.yml
 ![image](https://github.com/user-attachments/assets/964a6494-7c57-4775-8958-888280bec8fd)
 
+5)docker compose up
+![image](https://github.com/user-attachments/assets/51586378-2a0e-4607-8bf3-181994be55b0)
+
+
 
 
 
