@@ -16,6 +16,10 @@
 5)docker compose up
 ![image](https://github.com/user-attachments/assets/51586378-2a0e-4607-8bf3-181994be55b0)
 
+6)docker compose up -d
+![image](https://github.com/user-attachments/assets/5c3ee328-d776-4006-9c90-eaf9e70ff06f)
+
+
 
 
 
