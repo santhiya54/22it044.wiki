@@ -6,5 +6,9 @@
 2)Create docker image
 ![image](https://github.com/user-attachments/assets/9d6d26a9-3e2c-421a-88f7-4d44525052f2)
 
+3)docker login and push docker images
+![image](https://github.com/user-attachments/assets/e780d5a3-1b82-4186-97f6-c429383e1560)
+
+
 
 
