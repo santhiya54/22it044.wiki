@@ -8,6 +8,8 @@
 
 3)docker login and push docker images
 ![image](https://github.com/user-attachments/assets/e780d5a3-1b82-4186-97f6-c429383e1560)
+![image](https://github.com/user-attachments/assets/817b5328-3507-4817-97cb-0291a5b359b6)
+
 
 
 
