@@ -11,7 +11,7 @@
 ![image](https://github.com/user-attachments/assets/817b5328-3507-4817-97cb-0291a5b359b6)
 
 4)create compose.yml
-![image](https://github.com/user-attachments/assets/964a6494-7c57-4775-8958-888280bec8fd)
+![image](https://github.com/user-attachments/assets/36adaa82-8637-405e-9e64-1afaa52af3e2)
 
 5)docker compose up
 ![image](https://github.com/user-attachments/assets/51586378-2a0e-4607-8bf3-181994be55b0)
