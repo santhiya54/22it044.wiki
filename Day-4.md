@@ -30,6 +30,15 @@ OUTPUT:
 
 ![image](https://github.com/user-attachments/assets/bc6b7923-ee6d-4ca4-b2ca-380c85715b50)
 
+5)docker push
+
+![Screenshot 2025-03-08 161623](https://github.com/user-attachments/assets/4f12266e-3584-4d83-837b-9bebfef5d35b)
+
+![Screenshot 2025-03-08 161707](https://github.com/user-attachments/assets/20d3d35b-f64e-4645-8f22-eefc61aed000)
+
+
+
+
 
 
 
