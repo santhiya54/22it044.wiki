@@ -22,7 +22,7 @@ OUTPUT:
 
 ![Screenshot 2025-03-08 125707](https://github.com/user-attachments/assets/42e61637-f22c-461d-88ca-f505892f3bdd)
 
-4)create docker-pipeline.yml
+4)create images(docker-pipeline.yml)
 
 ![image](https://github.com/user-attachments/assets/f0c2f001-fb2d-459f-870f-df33ce95194c)
 
