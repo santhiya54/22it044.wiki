@@ -12,6 +12,12 @@ OUTPUT:
 
 3)Created pip line
 
+CODING:
+
+![Screenshot 2025-03-08 125448](https://github.com/user-attachments/assets/ce0c6a93-a7c0-4f2d-8817-07b1fe0c8d83)
+
+OUTPUT:
+
 ![Screenshot 2025-03-08 125643](https://github.com/user-attachments/assets/1bc04efb-9b82-4789-99ef-f17fdc0518a6)
 
 ![Screenshot 2025-03-08 125707](https://github.com/user-attachments/assets/42e61637-f22c-461d-88ca-f505892f3bdd)
